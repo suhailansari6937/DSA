@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/suhailansari6937/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2096-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/suhailansari6937/DSA/tree/master/2096-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2409-count-days-spent-together](https://github.com/suhailansari6937/DSA/tree/master/2409-count-days-spent-together) |
+| [3983-subsequence-after-one-replacement](https://github.com/suhailansari6937/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0532-k-diff-pairs-in-an-array](https://github.com/suhailansari6937/DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0647-palindromic-substrings](https://github.com/suhailansari6937/DSA/tree/master/0647-palindromic-substrings) |
+| [3983-subsequence-after-one-replacement](https://github.com/suhailansari6937/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
